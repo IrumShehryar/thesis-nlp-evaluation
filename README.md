@@ -7,7 +7,7 @@ Metropolia University of Applied Sciences, May 2026
 Grade: 5/5
 
 📄 **Full thesis:** [URN:NBN:fi:amk-2026051311846](https://urn.fi/URN:NBN:fi:amk-2026051311846)
-📊 **Presentation Slides:** [View Slides (PDF)](./Thesis-presentation-document-level-location-selection.pdf)
+📊 **Presentation Slides:** [View Slides (PDF)](./Thesis-presentation.pdf)
 ---
 
 ## Overview
